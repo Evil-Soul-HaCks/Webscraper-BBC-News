@@ -15,7 +15,7 @@ from_email = os.getenv("from_email")
 to_email = os.getenv("to_email")
 
 # website url
-url = "https://www.bbc.com/"
+url = "https://www.bbc.cokm/"
 
 # get html
 response = requests.get(url)
