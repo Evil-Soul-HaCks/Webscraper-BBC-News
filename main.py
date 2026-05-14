@@ -1,3 +1,5 @@
+#This is just to prove that commit works
+
 import requests
 from bs4 import BeautifulSoup
 import smtplib
@@ -8,6 +10,8 @@ import time
 import schedule
 from dotenv import load_dotenv
 import os
+
+
 
 load_dotenv()
 APP_PASSWORD = os.getenv("APP_PASSWORD")
